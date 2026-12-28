@@ -1,0 +1,268 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang="uz"&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+&lt;meta name="description" content="BUILDPRO - Premium qurilish kompaniyasi. Zamonaviy va ishonchli qurilish xizmatlari.">&gt;
+&lt;meta name="keywords" content="qurilish, premium, BUILDPRO, uy-joy, tijorat, O'zbekiston"&gt;
+&lt;meta name="author" content="BUILDPRO"&gt;
+&lt;meta property="og:title" content="BUILDPRO - Premium Qurilish Kompaniyasi"&gt;
+&lt;meta property="og:description" content="Sifat va ishonch - bizning asosiy qadriyatimiz"&gt;
+&lt;meta property="og:type" content="website"&gt;
+&lt;title&gt;BUILDPRO - Premium Qurilish Kompaniyasi | O'zbekiston&lt;/title&gt;
+&lt;style&gt;
+:root{--navy:#0f1923;--charcoal:#1a2332;--dark:#0a0f16;--yellow:#f5c518;--yellow-dark:#d4a800;--white:#ffffff;--gray-100:#f4f5f7;--gray-600:#6b7280;--gray-800:#1f2937;--text:#e5e7eb;--text-muted:#9ca3af}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--navy);color:var(--text);line-height:1.6}
+nav{position:fixed;top:0;left:0;right:0;background:rgba(15,25,35,0.97);backdrop-filter:blur(12px);z-index:1000;padding:0 2rem;border-bottom:1px solid rgba(245,197,24,0.15)}
+.nav-container{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-size:1.5rem;font-weight:800;color:var(--white);text-decoration:none;letter-spacing:2px}
+.logo span{color:var(--yellow)}
+.nav-links{display:flex;gap:1.5rem;list-style:none;align-items:center}
+.nav-links a{color:var(--text-muted);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color 0.3s;letter-spacing:0.5px}
+.nav-links a:hover,.nav-links a:focus{color:var(--yellow)}
+.lang-selector{display:flex;gap:0.25rem;background:var(--charcoal);border-radius:6px;padding:3px}
+.lang-btn{padding:4px 10px;border:none;background:transparent;color:var(--text-muted);cursor:pointer;border-radius:4px;font-size:0.8rem;font-weight:600;transition:all 0.3s}
+.lang-btn.active{background:var(--yellow);color:var(--navy)}
+.lang-btn:focus{outline:2px solid var(--yellow);outline-offset:2px}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:5px}
+.hamburger span{width:25px;height:2px;background:var(--white);transition:0.3s}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--dark) 0%,var(--navy) 50%,var(--charcoal) 100%);padding:2rem}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(245,197,24,0.02) 40px,rgba(245,197,24,0.02) 80px)}
+.hero-content{position:relative;z-index:2;text-align:center;max-width:800px}
+.hero-badge{display:inline-block;background:rgba(245,197,24,0.1);border:1px solid rgba(245,197,24,0.3);color:var(--yellow);padding:0.5rem 1.5rem;border-radius:50px;font-size:0.85rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.5rem}
+.hero h1{font-size:3.5rem;font-weight:800;line-height:1.1;margin-bottom:1.5rem;color:var(--white)}
+.hero h1 .highlight{color:var(--yellow)}
+.hero p{font-size:1.2rem;color:var(--text-muted);margin-bottom:2.5rem;max-width:600px;margin-left:auto;margin-right:auto}
+.hero-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{padding:0.875rem 2rem;border-radius:8px;font-size:1rem;font-weight:600;text-decoration:none;transition:all 0.3s;cursor:pointer;border:none;display:inline-flex;align-items:center;gap:0.5rem}
+.btn-primary{background:var(--yellow);color:var(--navy)}
+.btn-primary:hover{background:var(--yellow-dark);transform:translateY(-2px);box-shadow:0 10px 30px rgba(245,197,24,0.3)}
+.btn-outline{background:transparent;color:var(--white);border:2px solid var(--gray-600)}
+.btn-outline:hover{border-color:var(--yellow);color:var(--yellow)}
+section{padding:5rem 2rem}
+.container{max-width:1200px;margin:0 auto}
+.section-header{text-align:center;margin-bottom:3.5rem}
+.section-header .label{color:var(--yellow);font-size:0.85rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:0.5rem;display:block}
+.section-header h2{font-size:2.5rem;color:var(--white);font-weight:700}
+.metrics{background:var(--charcoal);padding:3rem 2rem}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;max-width:1000px;margin:0 auto;text-align:center}
+.metric-item h3{font-size:2.5rem;color:var(--yellow);font-weight:800}
+.metric-item p{color:var(--text-muted);font-size:0.9rem;margin-top:0.5rem}
+.demo-note{text-align:center;color:var(--text-muted);font-size:0.8rem;margin-top:2rem;font-style:italic}
+.services{background:var(--navy)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.service-card{background:var(--charcoal);border-radius:12px;padding:2rem;border:1px solid rgba(255,255,255,0.05);transition:all 0.3s}
+.service-card:hover{transform:translateY(-5px);border-color:rgba(245,197,24,0.3);box-shadow:0 20px 40px rgba(0,0,0,0.3)}
+.service-icon{width:60px;height:60px;background:rgba(245,197,24,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.5rem}
+.service-card h3{color:var(--white);font-size:1.3rem;margin-bottom:0.75rem}
+.service-card p{color:var(--text-muted);font-size:0.95rem}
+.about{background:var(--charcoal)}
+.about-content{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.about-text h3{color:var(--white);font-size:1.8rem;margin-bottom:1rem}
+.about-text p{color:var(--text-muted);margin-bottom:1rem}
+.about-features{list-style:none;margin-top:1.5rem}
+.about-features li{padding:0.5rem 0;color:var(--text);display:flex;align-items:center;gap:0.75rem}
+.about-features li::before{content:'\2713';color:var(--yellow);font-weight:bold;font-size:1.1rem}
+.about-visual{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.about-box{background:var(--navy);border-radius:12px;padding:2rem;text-align:center;border:1px solid rgba(255,255,255,0.05)}
+.about-box .big-number{font-size:2.5rem;font-weight:800;color:var(--yellow)}
+.about-box p{color:var(--text-muted);font-size:0.85rem;margin-top:0.5rem}
+.projects{background:var(--navy)}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.project-card{background:var(--charcoal);border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.05);transition:all 0.3s}
+.project-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(0,0,0,0.3)}
+.project-img{height:200px;background:linear-gradient(135deg,var(--gray-800),var(--charcoal));display:flex;align-items:center;justify-content:center;font-size:3rem}
+.project-info{padding:1.5rem}
+.project-info .tag{display:inline-block;background:rgba(245,197,24,0.1);color:var(--yellow);padding:0.25rem 0.75rem;border-radius:20px;font-size:0.75rem;font-weight:600;margin-bottom:0.75rem}
+.project-info h3{color:var(--white);font-size:1.1rem;margin-bottom:0.5rem}
+.project-info p{color:var(--text-muted);font-size:0.9rem}
+.contact{background:var(--charcoal)}
+.contact-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.contact-info h3{color:var(--white);font-size:1.5rem;margin-bottom:1rem}
+.contact-info>p{color:var(--text-muted);margin-bottom:2rem}
+.contact-item{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem}
+.contact-item .icon{width:40px;height:40px;background:rgba(245,197,24,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.contact-item .detail h4{color:var(--white);font-size:0.95rem;margin-bottom:0.25rem}
+.contact-item .detail p{color:var(--text-muted);font-size:0.9rem}
+.contact-form{background:var(--navy);border-radius:12px;padding:2.5rem;border:1px solid rgba(255,255,255,0.05)}
+.form-group{margin-bottom:1.25rem}
+.form-group label{display:block;color:var(--text);font-size:0.9rem;font-weight:600;margin-bottom:0.5rem}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:0.75rem 1rem;background:var(--charcoal);border:1px solid rgba(255,255,255,0.1);border-radius:8px;color:var(--white);font-size:1rem;transition:border-color 0.3s;font-family:inherit}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:var(--yellow)}
+.form-group textarea{resize:vertical;min-height:120px}
+.form-success{display:none;background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);color:#22c55e;padding:1rem;border-radius:8px;text-align:center;margin-top:1rem;font-weight:600}
+.form-success.show{display:block}
+footer{background:var(--dark);padding:3rem 2rem 1.5rem;border-top:1px solid rgba(255,255,255,0.05)}
+.footer-content{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:2rem}
+.footer-brand .logo{margin-bottom:1rem;display:inline-block}
+.footer-brand p{color:var(--text-muted);font-size:0.9rem}
+.footer-col h4{color:var(--white);font-size:1rem;margin-bottom:1rem}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:0.5rem}
+.footer-col ul a{color:var(--text-muted);text-decoration:none;font-size:0.9rem;transition:color 0.3s}
+.footer-col ul a:hover{color:var(--yellow)}
+.footer-bottom{max-width:1200px;margin:0 auto;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.05);text-align:center;color:var(--text-muted);font-size:0.85rem}
+@media(max-width:768px){
+.hamburger{display:flex}
+.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--charcoal);flex-direction:column;padding:1.5rem;gap:1rem;border-top:1px solid rgba(255,255,255,0.05)}
+.nav-links.open{display:flex}
+.hero h1{font-size:2.2rem}
+.hero p{font-size:1rem}
+.metrics-grid{grid-template-columns:repeat(2,1fr)}
+.about-content{grid-template-columns:1fr;gap:2rem}
+.contact-wrapper{grid-template-columns:1fr;gap:2rem}
+.footer-content{grid-template-columns:1fr;gap:2rem}
+.services-grid,.projects-grid{grid-template-columns:1fr}
+section{padding:3rem 1.5rem}
+.section-header h2{font-size:1.8rem}
+}
+@media(max-width:480px){
+.hero h1{font-size:1.8rem}
+.metrics-grid{grid-template-columns:1fr}
+.hero-buttons{flex-direction:column;align-items:center}
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;nav&gt;
+&lt;div class="nav-container"&gt;
+&lt;a href="#hero" class="logo" aria-label="BUILDPRO bosh sahifa"&gt;BUILD&lt;span&gt;PRO&lt;/span&gt;&lt;/a&gt;
+&lt;ul class="nav-links" id="navLinks" role="navigation" aria-label="Asosiy navigatsiya"&gt;
+&lt;li&gt;&lt;a href="#services" data-i18n="nav_services"&gt;Xizmatlar&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#about" data-i18n="nav_about"&gt;Biz haqimizda&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#projects" data-i18n="nav_projects"&gt;Loyihalar&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#contact" data-i18n="nav_contact"&gt;Aloqa&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;div class="lang-selector" role="group" aria-label="Til tanlash"&gt;
+&lt;button class="lang-btn active" data-lang="uz" aria-label="O'zbekcha"&gt;UZ&lt;/button&gt;
+&lt;button class="lang-btn" data-lang="ru" aria-label="Русский"&gt;RU&lt;/button&gt;
+&lt;button class="lang-btn" data-lang="en" aria-label="English"&gt;EN&lt;/button&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;button class="hamburger" id="hamburger" aria-label="Menyuni ochish" aria-expanded="false"&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;/nav&gt;
+&lt;section class="hero" id="hero"&gt;
+&lt;div class="hero-content"&gt;
+&lt;div class="hero-badge" data-i18n="hero_badge"&gt;Premium Qurilish Kompaniyasi&lt;/div&gt;
+&lt;h1 data-i18n="hero_title"&gt;Biznesingiz uchun &lt;span class="highlight"&gt;Mustahkam&lt;/span&gt; poydevor quring&lt;/h1&gt;
+&lt;p data-i18n="hero_desc"&gt;BUILDPRO — zamonaviy qurilish texnologiyalari va professional jamoa bilan orzudagi obyektıngizni hayotga tatbiq etamiz.&lt;/p&gt;
+&lt;div class="hero-buttons"&gt;
+&lt;a href="#contact" class="btn btn-primary" data-i18n="hero_btn1"&gt;Bepul maslahat olish&lt;/a&gt;
+&lt;a href="#projects" class="btn btn-outline" data-i18n="hero_btn2"&gt;Loyihalarni korish&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="metrics" id="metrics" aria-label="Kompaniya ko'rsatkichlari"&gt;
+&lt;div class="metrics-grid"&gt;
+&lt;div class="metric-item"&gt;&lt;h3&gt;15+&lt;/h3&gt;&lt;p data-i18n="metric_years"&gt;Yillik tajriba&lt;/p&gt;&lt;/div&gt;
+&lt;div class="metric-item"&gt;&lt;h3&gt;200+&lt;/h3&gt;&lt;p data-i18n="metric_projects"&gt;Yakunlangan loyihalar&lt;/p&gt;&lt;/div&gt;
+&lt;div class="metric-item"&gt;&lt;h3&gt;50+&lt;/h3&gt;&lt;p data-i18n="metric_experts"&gt;Mutaxassislar&lt;/p&gt;&lt;/div&gt;
+&lt;div class="metric-item"&gt;&lt;h3&gt;98%&lt;/h3&gt;&lt;p data-i18n="metric_satisfaction"&gt;Mijozlar mamnunligi&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class="demo-note" data-i18n="demo_note"&gt;* Yuqoridagi malumotlar namoyish uchun keltirilgan (portfolio demo)&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="services" id="services"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="label" data-i18n="services_label"&gt;Bizning xizmatlarimiz&lt;/span&gt;
+&lt;h2 data-i18n="services_title"&gt;Qurilish sohasidagi to'liq xizmatlar&lt;/h2&gt;
+&lt;/div&gt;
+&lt;div class="services-grid"&gt;
+&lt;article class="service-card"&gt;&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#127959;&amp;#65039;&lt;/div&gt;&lt;h3 data-i18n="svc1_title"&gt;Uy-joy qurilishi&lt;/h3&gt;&lt;p data-i18n="svc1_desc"&gt;Individual uy-joylar, kop qavatli uylar va turar-joy majmualarini qurish.&lt;/p&gt;&lt;/article&gt;
+&lt;article class="service-card"&gt;&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#127970;&lt;/div&gt;&lt;h3 data-i18n="svc2_title"&gt;Tijorat binolar&lt;/h3&gt;&lt;p data-i18n="svc2_desc"&gt;Ofis markazlari, savdo markazlari va mehmonxonalar qurilishi.&lt;/p&gt;&lt;/article&gt;
+&lt;article class="service-card"&gt;&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#128295;&lt;/div&gt;&lt;h3 data-i18n="svc3_title"&gt;Tamirlash ishlari&lt;/h3&gt;&lt;p data-i18n="svc3_desc"&gt;Ichki va tashqi tamirlash ishlari. Dizayn loyihalar bilan yangilang.&lt;/p&gt;&lt;/article&gt;
+&lt;article class="service-card"&gt;&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#128208;&lt;/div&gt;&lt;h3 data-i18n="svc4_title"&gt;Loyihalash&lt;/h3&gt;&lt;p data-i18n="svc4_desc"&gt;Arxitektura va muhandislik loyihalari. 3D modellashtirash.&lt;/p&gt;&lt;/article&gt;
+&lt;article class="service-card"&gt;&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#127981;&lt;/div&gt;&lt;h3 data-i18n="svc5_title"&gt;Sanoat obyektlari&lt;/h3&gt;&lt;p data-i18n="svc5_desc"&gt;Zavodlar, ombxonalar va ishlab chiqarish majmualarini qurish.&lt;/p&gt;&lt;/article&gt;
+&lt;article class="service-card"&gt;&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#128739;&amp;#65039;&lt;/div&gt;&lt;h3 data-i18n="svc6_title"&gt;Yol qurilishi&lt;/h3&gt;&lt;p data-i18n="svc6_desc"&gt;Avtomobil yollari, kopriklar va yol tarmoqlarini qurish.&lt;/p&gt;&lt;/article&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="about" id="about"&gt;
+&lt;div class="container"&gt;
+&lt;div class="about-content"&gt;
+&lt;div class="about-text"&gt;
+&lt;span class="label" style="color:var(--yellow);font-size:0.85rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;display:block;margin-bottom:0.5rem" data-i18n="about_label"&gt;Biz haqimizda&lt;/span&gt;
+&lt;h3 data-i18n="about_title"&gt;Sifat va ishonch — bizning asosiy qadriyatimiz&lt;/h3&gt;
+&lt;p data-i18n="about_desc1"&gt;BUILDPRO — O'zbekistonda falıyat yurituvchi premium qurilish kompaniyasi. Har bir loyihaga individual yondashuv.&lt;/p&gt;
+&lt;p data-i18n="about_desc2"&gt;Jamoadagi professional mutaxassislar zamonaviy texnologiyalardan falıdalanib, eng yuqori natijalarga erishadi.&lt;/p&gt;
+&lt;ul class="about-features"&gt;
+&lt;li data-i18n="about_f1"&gt;Garantijali sifat&lt;/li&gt;
+&lt;li data-i18n="about_f2"&gt;Zamonaviy texnologiyalar&lt;/li&gt;
+&lt;li data-i18n="about_f3"&gt;O'z vaqtida topshirish&lt;/li&gt;
+&lt;li data-i18n="about_f4"&gt;Shaffof narxlar&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="about-visual" aria-label="Kompaniya statistikasi"&gt;
+&lt;div class="about-box"&gt;&lt;div class="big-number"&gt;15+&lt;/div&gt;&lt;p data-i18n="about_box1"&gt;Yillik tajriba&lt;/p&gt;&lt;/div&gt;
+&lt;div class="about-box"&gt;&lt;div class="big-number"&gt;200+&lt;/div&gt;&lt;p data-i18n="about_box2"&gt;Loyihalar&lt;/p&gt;&lt;/div&gt;
+&lt;div class="about-box"&gt;&lt;div class="big-number"&gt;50+&lt;/div&gt;&lt;p data-i18n="about_box3"&gt;Mutaxassislar&lt;/p&gt;&lt;/div&gt;
+&lt;div class="about-box"&gt;&lt;div class="big-number"&gt;98%&lt;/div&gt;&lt;p data-i18n="about_box4"&gt;Mamnun mijozlar&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="projects" id="projects"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="label" data-i18n="projects_label"&gt;Loyihalar&lt;/span&gt;
+&lt;h2 data-i18n="projects_title"&gt;Yakunlangan ishimiz&lt;/h2&gt;
+&lt;/div&gt;
+&lt;div class="projects-grid"&gt;
+&lt;article class="project-card"&gt;&lt;div class="project-img" aria-hidden="true"&gt;&amp;#127970;&lt;/div&gt;&lt;div class="project-info"&gt;&lt;span class="tag" data-i18n="proj1_tag"&gt;Tijorat&lt;/span&gt;&lt;h3 data-i18n="proj1_title"&gt;"Oslo" savdo markazi&lt;/h3&gt;&lt;p data-i18n="proj1_desc"&gt;5 qavatli zamonaviy savdo markazi — 15,000 m2. Demo loyiha.&lt;/p&gt;&lt;/div&gt;&lt;/article&gt;
+&lt;article class="project-card"&gt;&lt;div class="project-img" aria-hidden="true"&gt;&amp;#127968;&lt;/div&gt;&lt;div class="project-info"&gt;&lt;span class="tag" data-i18n="proj2_tag"&gt;Uy-joy&lt;/span&gt;&lt;h3 data-i18n="proj2_title"&gt;"Yangihayot" turar-joy majmuasi&lt;/h3&gt;&lt;p data-i18n="proj2_desc"&gt;120 kvartirali zamonaviy turar-joy majmuasi. Demo loyiha.&lt;/p&gt;&lt;/div&gt;&lt;/article&gt;
+&lt;article class="project-card"&gt;&lt;div class="project-img" aria-hidden="true"&gt;&amp;#127981;&lt;/div&gt;&lt;div class="project-info"&gt;&lt;span class="tag" data-i18n="proj3_tag"&gt;Sanoat&lt;/span&gt;&lt;h3 data-i18n="proj3_title"&gt;"Tekstil Park" ishlab chiqarish kompleksi&lt;/h3&gt;&lt;p data-i18n="proj3_desc"&gt;25,000 m2 ishlab chiqarish binosi. Demo loyiha.&lt;/p&gt;&lt;/div&gt;&lt;/article&gt;
+&lt;/div&gt;
+&lt;p class="demo-note" data-i18n="projects_demo"&gt;* Barcha loyihalar portfolio demo uchun keltirilgan. Haqiqiy yakunlangan shartnomalar emas.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="contact" id="contact"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="label" data-i18n="contact_label"&gt;Aloqa&lt;/span&gt;
+&lt;h2 data-i18n="contact_title"&gt;Biz bilan bog'laning&lt;/h2&gt;
+&lt;/div&gt;
+&lt;div class="contact-wrapper"&gt;
+&lt;div class="contact-info"&gt;
+&lt;h3 data-i18n="contact_info_title"&gt;Savollaringiz bormi?&lt;/h3&gt;
+&lt;p data-i18n="contact_info_desc"&gt;Biz sizga yordam berishga tayyormiz. Quyidagi manzillar orqali bog'laning.&lt;/p&gt;
+&lt;div class="contact-item"&gt;&lt;div class="icon" aria-hidden="true"&gt;&amp;#128205;&lt;/div&gt;&lt;div class="detail"&gt;&lt;h4 data-i18n="contact_addr_label"&gt;Manzil&lt;/h4&gt;&lt;p data-i18n="contact_addr"&gt;Toshkent sh., Chilonzor tumani (namunaviy)&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class="contact-item"&gt;&lt;div class="icon" aria-hidden="true"&gt;&amp;#128222;&lt;/div&gt;&lt;div class="detail"&gt;&lt;h4 data-i18n="contact_phone_label"&gt;Telefon&lt;/h4&gt;&lt;p&gt;+998 90 123 45 67 (namunaviy)&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class="contact-item"&gt;&lt;div class="icon" aria-hidden="true"&gt;&amp;#9993;&amp;#65039;&lt;/div&gt;&lt;div class="detail"&gt;&lt;h4 data-i18n="contact_email_label"&gt;Email&lt;/h4&gt;&lt;p&gt;info@buildpro-example.uz (namunaviy)&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;form class="contact-form" id="contactForm" aria-label="Aloqa formasi" novalidate&gt;
+&lt;div class="form-group"&gt;&lt;label for="name" data-i18n="form_name_label"&gt;Ismingiz *&lt;/label&gt;&lt;input type="text" id="name" name="name" required placeholder="Ismingizni kiriting"&gt;&lt;/div&gt;
+&lt;div class="form-group"&gt;&lt;label for="phone" data-i18n="form_phone_label"&gt;Telefon raqamingiz *&lt;/label&gt;&lt;input type="tel" id="phone" name="phone" required placeholder="+998 90 000 00 00"&gt;&lt;/div&gt;
+&lt;div class="form-group"&gt;&lt;label for="email" data-i18n="form_email_label"&gt;Email&lt;/label&gt;&lt;input type="email" id="email" name="email" placeholder="email@example.com"&gt;&lt;/div&gt;
+&lt;div class="form-group"&gt;&lt;label for="service" data-i18n="form_service_label"&gt;Xizmat turi *&lt;/label&gt;&lt;select id="service" name="service" required&gt;&lt;option value="" data-i18n="form_service_select"&gt;Xizmat turini tanlang&lt;/option&gt;&lt;option value="uyjoy" data-i18n="form_opt1"&gt;Uy-joy qurilishi&lt;/option&gt;&lt;option value="tijorat" data-i18n="form_opt2"&gt;Tijorat bino&lt;/option&gt;&lt;option value="tamirlash" data-i18n="form_opt3"&gt;Tamirlash&lt;/option&gt;&lt;option value="loyihalash" data-i18n="form_opt4"&gt;Loyihalash&lt;/option&gt;&lt;option value="boshqa" data-i18n="form_opt5"&gt;Boshqa&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+&lt;div class="form-group"&gt;&lt;label for="message" data-i18n="form_msg_label"&gt;Xabar *&lt;/label&gt;&lt;textarea id="message" name="message" required placeholder="Loyihangiz haqida qisqacha yozing..."&gt;&lt;/textarea&gt;&lt;/div&gt;
+&lt;button type="submit" class="btn btn-primary" style="width:100%" data-i18n="form_submit"&gt;Yuborish&lt;/button&gt;
+&lt;div class="form-success" id="formSuccess" role="alert" data-i18n="form_success"&gt;&amp;#10003; Rahmat! Xabaringiz muvaffaqiyatli yuborildi.&lt;/div&gt;
+&lt;/form&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;footer&gt;
+&lt;div class="footer-content"&gt;
+&lt;div class="footer-brand"&gt;&lt;a href="#hero" class="logo"&gt;BUILD&lt;span&gt;PRO&lt;/span&gt;&lt;/a&gt;&lt;p data-i18n="footer_desc"&gt;Premium qurilish kompaniyasi. Sifat, ishonch va innovatsiya.&lt;/p&gt;&lt;/div&gt;
+&lt;div class="footer-col"&gt;&lt;h4 data-i18n="footer_nav_title"&gt;Navigatsiya&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="#services" data-i18n="nav_services2"&gt;Xizmatlar&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#about" data-i18n="nav_about2"&gt;Biz haqimizda&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#projects" data-i18n="nav_projects2"&gt;Loyihalar&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#contact" data-i18n="nav_contact2"&gt;Aloqa&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;div class="footer-col"&gt;&lt;h4 data-i18n="footer_contact_title"&gt;Aloqa&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="tel:+998901234567"&gt;+998 90 123 45 67&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="mailto:info@buildpro-example.uz"&gt;info@buildpro-example.uz&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#contact"&gt;Toshkent, O'zbekiston&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="footer-bottom"&gt;&lt;p&gt;&amp;copy; 2024 BUILDPRO. Barcha huquqlar himoyalangan. | Portfolio demo loyiha.&lt;/p&gt;&lt;/div&gt;
+&lt;/footer&gt;
+&lt;script&gt;
+var T={
+uz:{nav_services:"Xizmatlar",nav_about:"Biz haqimizda",nav_projects:"Loyihalar",nav_contact:"Aloqa",nav_services2:"Xizmatlar",nav_about2:"Biz haqimizda",nav_projects2:"Loyihalar",nav_contact2:"Aloqa",hero_badge:"Premium Qurilish Kompaniyasi",hero_title:'Biznesingiz uchun &lt;span class="highlight"&gt;Mustahkam&lt;/span&gt; poydevor quring',hero_desc:"BUILDPRO — zamonaviy qurilish texnologiyalari va professional jamoa bilan orzudagi obyektıngizni hayotga tatbiq etamiz.",hero_btn1:"Bepul maslahat olish",hero_btn2:"Loyihalarni korish",metric_years:"Yillik tajriba",metric_projects:"Yakunlangan loyihalar",metric_experts:"Mutaxassislar",metric_satisfaction:"Mijozlar mamnunligi",demo_note:"* Yuqoridagi malumotlar namoyish uchun keltirilgan",services_label:"Bizning xizmatlarimiz",services_title:"Qurilish sohasidagi to'liq xizmatlar",svc1_title:"Uy-joy qurilishi",svc1_desc:"Individual uy-joylar va turar-joy majmualarini qurish.",svc2_title:"Tijorat binolar",svc2_desc:"Ofis markazlari va savdo markazlari qurilishi.",svc3_title:"Tamirlash ishlari",svc3_desc:"Ichki va tashqi tamirlash ishlari.",svc4_title:"Loyihalash",svc4_desc:"Arxitektura va muhandislik loyihalari.",svc5_title:"Sanoat obyektlari",svc5_desc:"Zavodlar va ishlab chiqarish majmualarini qurish.",svc6_title:"Yol qurilishi",svc6_desc:"Avtomobil yollari va kopriklarni qurish.",about_label:"Biz haqimizda",about_title:"Sifat va ishonch — bizning asosiy qadriyatimiz",about_desc1:"BUILDPRO — O'zbekistonda falıyat yurituvchi premium qurilish kompaniyasi.",about_desc2:"Zamonaviy texnologiyalar bilan eng yuqori natijalar.",about_f1:"Garantijali sifat",about_f2:"Zamonaviy texnologiyalar",about_f3:"O'z vaqtida topshirish",about_f4:"Shaffof narxlar",about_box1:"Yillik tajriba",about_box2:"Loyihalar",about_box3:"Mutaxassislar",about_box4:"Mamnun mijozlar",projects_label:"Loyihalar",projects_title:"Yakunlangan ishimiz",proj1_tag:"Tijorat",proj1_title:"Oslo savdo markazi",proj1_desc:"5 qavatli savdo markazi. Demo.",proj2_tag:"Uy-joy",proj2_title:"Yangihayot majmuasi",proj2_desc:"120 kvartirali majmua. Demo.",proj3_tag:"Sanoat",proj3_title:"Tekstil Park kompleksi",proj3_desc:"25000 m2 bino. Demo.",projects_demo:"* Loyihalar portfolio demo uchun.",contact_label:"Aloqa",contact_title:"Biz bilan bog'laning",contact_info_title:"Savollaringiz bormi?",contact_info_desc:"Biz yordam berishga tayyormiz.",contact_addr_label:"Manzil",contact_addr:"Toshkent (namunaviy)",contact_phone_label:"Telefon",contact_email_label:"Email",form_name_label:"Ismingiz *",form_phone_label:"Telefon *",form_email_label:"Email",form_service_label:"Xizmat turi *",form_service_select:"Tanlang",form_opt1:"Uy-joy qurilishi",form_opt2:"Tijorat bino",form_opt3:"Tamirlash",form_opt4:"Loyihalash",form_opt5:"Boshqa",form_msg_label:"Xabar *",form_submit:"Yuborish",form_success:"Rahmat! Xabaringiz yuborildi.",footer_desc:"Premium qurilish kompaniyasi.",footer_nav_title:"Navigatsiya",footer_contact_title:"Aloqa"},
+ru:{nav_services:"Ycyrnr",nav_about:"O Hac",nav_projects:"HpoeKTrbI",nav_contact:"KoHTaKTrbI",nav_services2:"Ycyrnr",nav_about2:"O Hac",nav_projects2:"HpoeKTrbI",nav_contact2:"KoHTaKTrbI",hero_badge:"HpEMyM CTpOHTeJIbHaA KoMnaHUA",hero_title:'IlocTpocMTe &lt;span class="highlight"&gt;HaAeKHbIfi&lt;/span&gt; $pyHAaMeHT AJIA BaInero 6H3Heca',hero_desc:"BUILDPRO — COBpeMeHHbIe CTpoHTeJIbHbIe TeXHOJIOrHH H npoOeccHoHaJIbHaA KoMaHaA.",hero_btn1:"HoJIyHTb KOHCyJIbTaIHIO",hero_btn2:"CMoTpeTb npoeKTrbI",metric_years:"JTer onbITa",metric_projects:"3aBepIleHHbIX npoeKTOB",metric_experts:"CneHaJIHCTOB",metric_satisfaction:"ABOJIbHbIX KJIHeHTOB",demo_note:"* AaHHbIe AJIA AeMOHCTpaI|HH",services_label:"HaIn ycyrnr",services_title:"IloJIHbIn cneKTp ycnyr",svc1_title:"XkJIOe CTpoHTeJIbCTBO",svc1_desc:"CTpoHTeJIbCTBO HHTeBHAYaJIbHbIX AOMOB.",svc2_title:"KoMepuecKHe 3AaHHA",svc2_desc:"OpcHbIX I|leHTPOB H TOPrOBbIX KOMnJIeKCOB.",svc3_title:"PeMOHTHbIe pa6OTbI",svc3_desc:"BHyTpeHHHH H BHeIlIHH peMOHT."},svc4_title:"HpoeKTHpoBaHHe",svc4_desc:"ApXHTeKTypHoe H HHKeHepHoe npoeKTHpoBaHHe.",svc5_title:"HpOMbIIIJIeHHbIe OObeKTrbI",svc5_desc:"CTpoHTeJIbCTBO 3aBOAOB H CKnAaOB.",svc6_title:"AOpoxHoe CTpoHTeJIbCTBO",svc6_desc:"CTpoHTeJIbCTBO AOpor H MOCTOB.",about_label:"O Hac",about_title:"KauecTBo H HaAeKHocTb",about_desc1:"BUILDPRO — npeMHUM CTpoHTeJIbHaA KOMnaHUA.",about_desc2:"CObpeMeHHbIe TeXHOJIOrHH AJIA JIyYInero pe3yJIbTaTa.",about_f1:"FapaHTHpOBaHHoe KauecTBo",about_f2:"CobpeMeHHbIe TeXHOJIOrHH",about_f3:"CBoeBpeMeHHaA Cdaua",about_f4:"HpO3paH4HbIe I|leHbI",about_box1:"JTer onbITa",about_box2:"HpoeKTOB",about_box3:"CneHaJIHCTOB",about_box4:"ABOJIbHbIX KJIHeHTOB",projects_label:"HpoeKTrbI",projects_title:"HaIn pa6OTbI",proj1_tag:"KoMepuecKHH",proj1_title:"TI|I Oslo",proj1_desc:"Demo.",proj2_tag:"XkJIObIfi",proj2_title:"XK Yangihayot",proj2_desc:"Demo.",proj3_tag:"HpOMbIIIJIeHHbIfi",proj3_title:"I|IK Tekstil Park",proj3_desc:"Demo.",projects_demo:"* Bce npoeKTrbI AJIA AeMO.",contact_label:"KoHTaKTrbI",contact_title:"CBHKeMCA CHaMH",contact_info_title:"EcTb BonpocbI?",contact_info_desc:"MbI FOTOBbI BaM nOMOUb.",contact_addr_label:"AApec",contact_addr:"r. TaInKeHT",contact_phone_label:"TeJieOoH",contact_email_label:"Email",form_name_label:"BaIne HMA *",form_phone_label:"TeJieOoH *",form_email_label:"Email",form_service_label:"Tnn ycyrnr *",form_service_select:"BbI6epHTe",form_opt1:"XkJIOe CTpoHTeJIbCTBO",form_opt2:"KoMepuecKoe 3AaHHe",form_opt3:"PeMOHT",form_opt4:"HpoeKTHpoBaHHe",form_opt5:"Apyroe",form_msg_label:"COo6IneHHe *",form_submit:"OTnpaBHTb",form_success:"CbIHa6o! CobIneHHe OTnpaBJieHO.",footer_desc:"HpEMyM CTpoHTeJIbHaA KOMnaHUA.",footer_nav_title:"HasaruaI|HA",footer_contact_title:"KoHTaKTrbI"},
+en:{nav_services:"Services",nav_about:"About",nav_projects:"Projects",nav_contact:"Contact",nav_services2:"Services",nav_about2:"About",nav_projects2:"Projects",nav_contact2:"Contact",hero_badge:"Premium Construction Company",hero_title:'Build a &lt;span class="highlight"&gt;Strong&lt;/span&gt; Foundation for Your Business',hero_desc:"BUILDPRO — modern construction technologies and professional team.",hero_btn1:"Get Free Consultation",hero_btn2:"View Projects",metric_years:"Years Experience",metric_projects:"Completed Projects",metric_experts:"Experts",metric_satisfaction:"Client Satisfaction",demo_note:"* Data is illustrative portfolio demo",services_label:"Our Services",services_title:"Full Range of Construction Services",svc1_title:"Residential Construction",svc1_desc:"Building individual homes and complexes.",svc2_title:"Commercial Buildings",svc2_desc:"Office centers and shopping malls.",svc3_title:"Renovation",svc3_desc:"Interior and exterior renovation.",svc4_title:"Design",svc4_desc:"Architecture and engineering design.",svc5_title:"Industrial Facilities",svc5_desc:"Building factories and warehouses.",svc6_title:"Road Construction",svc6_desc:"Building roads and bridges.",about_label:"About Us",about_title:"Quality and Trust — Our Core Values",about_desc1:"BUILDPRO is a premium construction company.",about_desc2:"Modern technologies for best results.",about_f1:"Guaranteed Quality",about_f2:"Modern Technologies",about_f3:"On-time Delivery",about_f4:"Transparent Pricing",about_box1:"Years Experience",about_box2:"Projects",about_box3:"Experts",about_box4:"Happy Clients",projects_label:"Projects",projects_title:"Our Completed Works",proj1_tag:"Commercial",proj1_title:"Oslo Shopping Center",proj1_desc:"Demo project.",proj2_tag:"Residential",proj2_title:"Yangihayot Complex",proj2_desc:"Demo project.",proj3_tag:"Industrial",proj3_title:"Tekstil Park Complex",proj3_desc:"Demo project.",projects_demo:"* All projects are demo content.",contact_label:"Contact",contact_title:"Contact Us",contact_info_title:"Have Questions?",contact_info_desc:"We are ready to help.",contact_addr_label:"Address",contact_addr:"Tashkent (sample)",contact_phone_label:"Phone",contact_email_label:"Email",form_name_label:"Your Name *",form_phone_label:"Your Phone *",form_email_label:"Email",form_service_label:"Service Type *",form_service_select:"Select",form_opt1:"Residential",form_opt2:"Commercial",form_opt3:"Renovation",form_opt4:"Design",form_opt5:"Other",form_msg_label:"Message *",form_submit:"Send",form_success:"Thank you! Message sent successfully.",footer_desc:"Premium construction company.",footer_nav_title:"Navigation",footer_contact_title:"Contact"}
+};
+function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-i18n]').forEach(function(el){var k=el.getAttribute('data-i18n');if(T[l]&amp;&amp;T[l][k])el.innerHTML=T[l][k]});document.querySelectorAll('.lang-btn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang')===l)})}
+document.querySelectorAll('.lang-btn').forEach(function(b){b.addEventListener('click',function(){setLang(this.getAttribute('data-lang'))})});
+var hamburger=document.getElementById('hamburger');var navLinks=document.getElementById('navLinks');
+hamburger.addEventListener('click',function(){navLinks.classList.toggle('open');hamburger.setAttribute('aria-expanded',navLinks.classList.contains('open'))});
+navLinks.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){navLinks.classList.remove('open');hamburger.setAttribute('aria-expanded','false')})});
+document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formSuccess').classList.add('show');this.reset();setTimeout(function(){document.getElementById('formSuccess').classList.remove('show')},5000)});
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
